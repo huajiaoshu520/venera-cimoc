@@ -1,11 +1,5 @@
 [
   {
-    "name": "51漫画",
-    "url": "https://cdn.jsdelivr.net/gh/huajiaoshu520/venera-cimoc@main/%E4%B8%89%E6%96%B9/51manga.js",
-    "key": "51manga",
-    "version": "1.0.0"
-  },
-  {
     "name": "嗶哩漫畫",
     "url": "https://cdn.jsdelivr.net/gh/huajiaoshu520/venera-cimoc@main/%E4%B8%89%E6%96%B9/bilimanga.js",
     "key": "bilimanga",
